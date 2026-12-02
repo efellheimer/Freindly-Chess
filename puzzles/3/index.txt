@@ -1,0 +1,20 @@
+1:"$Sreact.fragment"
+2:I[1725,["619","static/chunks/619-ba102abea3e3d0e4.js","177","static/chunks/app/layout-773034febec42157.js"],"default"]
+3:I[9766,[],""]
+4:I[8924,[],""]
+5:I[2619,["619","static/chunks/619-ba102abea3e3d0e4.js","345","static/chunks/app/not-found-a111ea545a413ddb.js"],""]
+7:I[4431,[],"OutletBoundary"]
+9:I[5278,[],"AsyncMetadataOutlet"]
+b:I[4431,[],"ViewportBoundary"]
+d:I[4431,[],"MetadataBoundary"]
+e:"$Sreact.suspense"
+10:I[7150,[],""]
+:HL["/Freindly-Chess/_next/static/css/745dea333952e4cf.css","style"]
+0:{"P":null,"b":"nsl513t08-AzaA5pEw4tn","p":"/Freindly-Chess","c":["","puzzles","3",""],"i":false,"f":[[["",{"children":["puzzles",{"children":[["id","3","d"],{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/Freindly-Chess/_next/static/css/745dea333952e4cf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":[["$","$L2",null,{}],["$","main",null,{"className":"wrap","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","h1",null,{"children":"That page is not here"}],["$","p",null,{"children":"Try a lesson, a puzzle, or a game instead."}],["$","p",null,{"children":["$","$L5",null,{"className":"button primary","href":"/","children":"Back to the start"}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","footer",null,{"className":"foot","children":"No account. Your progress stays on this device."}]]}]}]]}],{"children":["puzzles",["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":[["id","3","d"],["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":["$L6",null,["$","$L7",null,{"children":["$L8",["$","$L9",null,{"promise":"$@a"}]]}]]}],{},null,false]},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,[["$","$Lb",null,{"children":"$Lc"}],null],["$","$Ld",null,{"children":["$","div",null,{"hidden":true,"children":["$","$e",null,{"fallback":null,"children":"$Lf"}]}]}]]}],false]],"m":"$undefined","G":["$10",[]],"s":false,"S":true}
+11:I[7241,["619","static/chunks/619-ba102abea3e3d0e4.js","77","static/chunks/77-77feb9b64a8b61c5.js","320","static/chunks/320-50442792cc453a94.js","194","static/chunks/app/puzzles/%5Bid%5D/page-056c61ecfad0267f.js"],"default"]
+6:["$","$L11",null,{"id":3}]
+c:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f3eadb"}]]
+8:null
+12:I[622,[],"IconMark"]
+a:{"metadata":[["$","title","0",{"children":"Friendly Chess"}],["$","meta","1",{"name":"description","content":"Short chess lessons, easy puzzles, and a game against the computer. No account."}],["$","link","2",{"rel":"icon","href":"/Freindly-Chess/favicon.svg"}],["$","$L12","3",{}]],"error":null,"digest":"$undefined"}
+f:"$a:metadata"

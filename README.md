@@ -10,7 +10,7 @@ Progress is stored in `localStorage` on this device.
 
 ## Pages
 
-The static site is written to `docs/` (`basePath` and `assetPrefix` are `/Freindly-Chess`, the name of this repository). GitHub Pages should serve the `docs` folder on the `main` branch:
+`basePath` and `assetPrefix` are `/Freindly-Chess`, the name of this repository. `npm run build` writes the static site to `docs/`, and the same files are also kept at the repository root so GitHub Pages can serve either folder on `main`:
 
 https://efellheimer.github.io/Freindly-Chess/
 
